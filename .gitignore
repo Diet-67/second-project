@@ -21,3 +21,4 @@ __pycache__/
 # Системные файлы
 Thumbs.db
 .DS_Store
+tmp_data.txt
